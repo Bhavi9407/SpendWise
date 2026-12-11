@@ -1,0 +1,25 @@
+# Local financial data
+/data/transactions.csv
+/data/budget.csv
+/data/savings-goals.csv
+/data/bills.csv
+
+# Java build output
+/out/
+*.class
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# IDE and operating-system files
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local modernization tooling
+/.github/modernize/
